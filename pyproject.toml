@@ -1,0 +1,10 @@
+[project]
+name = "build-llm-from-scratch"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "tensorflow>=2.15.0",
+    "tqdm>=4.66",
+]
